@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>Ariunaa's Beach Resort</title>
+	<link rel="stylesheet" href="css/style.css" type="text/css">
+</head>
+<body>
+	<div id="background">
+		<div id="page">
+			<div id="header">
+				<div id="logo">
+					<a href="index.html"><img src="images/logo.png" alt="Ariunaa's Beach Resort logo" height="100" width="862"></a>
+				</div>
+				<div id="navigation">
+					<ul>
+						<li class="selected">
+							<a href="index.html">Home</a>
+						</li>
+						<li>
+							<a href="about.html">About</a>
+						</li>
+						<li>
+							<a href="rooms.html">Rooms</a>
+						</li>
+						<li>
+							<a href="activities.html">Resort activities</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+			<div id="contents">
+				<div id="adbox">
+					<img src="images/banner.jpg" alt="Our beach at sunset">
+					<h1>Sunsets, Sand and Sea at Ariunaa's Beach Resort</h1>
+					<h2 id="welcome"></h2>
+					<p>
+						<b>Original template:</b> <a href="https://freewebsitetemplates.com/preview/beachresort/index.html" target="_blank">Beach resort template</a>
+					</p>
+					<div id="myTool">
+						<h3>Plan your stay</h3>
+						<select id="roomType">
+							<option value="250" data-name="Sunset Suite">Sunset Suite ($250/day)</option>
+							<option value="180" data-name="Deluxe Beach Room">Deluxe Beach Room ($180/day)</option>
+							<option value="120" data-name="Garden Room">Garden Room ($120/day)</option>
+						</select>
+						<input type="number" id="nights" min="1" placeholder="Nights">
+						<button onclick="calcStay()">Calculate</button>
+						<p id="result"></p>
+					</div>
+				</div>
+				<div id="main">
+					<div id="testimonials" class="box">
+						<div>
+							<div>
+								<h3>Guest Reviews</h3>
+								<p>
+									“Best sunsets I've ever seen. The room was right on the beach and the staff were great.” <span>- Aksel</span>
+								</p>	
+								<p>
+									“We came for a weekend and stayed a week. The kayaking and the sunset cruise were the highlights.” <span>- Wilfie</span>
+								</p>
+								<p>
+									“Quiet, clean and beautiful. The staff remembered our names on the second day, and breakfast on the terrace was perfect.” <span>- Bat</span>
+								</p>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div id="sidebar">
+					<div class="section">
+						<a href="rooms.html"><img src="images/side-rooms.jpg" alt="Our rooms"><span class="label">Rooms</span></a>
+					</div>
+					<div class="section">
+						<a href="activities.html"><img src="images/side-activities.jpg" alt="Resort activities"><span class="label">Activities</span></a>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div id="footer">
+			<div>
+				<ul class="navigation">
+					<li class="active">
+						<a href="index.html">Home</a>
+					</li>
+					<li>
+						<a href="about.html">About</a>
+					</li>
+					<li>
+						<a href="rooms.html">Rooms</a>
+					</li>
+					<li>
+						<a href="activities.html">Resort activities</a>
+					</li>
+				</ul>
+			</div>
+			<p>
+				Student ID: 26224009 | Ariunaa Chagnaadorj
+			</p>
+		</div>
+	</div>
+	<script>
+		// Welcome message
+		var hour = new Date().getHours();
+		var greeting = hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening";
+		document.getElementById("welcome").textContent = greeting + "! Welcome to Ariunaa's Beach Resort!";
+
+		// Stay calculator
+		function calcStay() {
+			var select = document.getElementById("roomType");
+			var rate = Number(select.value);
+			var roomName = select.options[select.selectedIndex].getAttribute("data-name");
+			var nights = parseInt(document.getElementById("nights").value, 10);
+			var result = document.getElementById("result");
+			if (isNaN(nights) || nights < 1) {
+				result.textContent = "Please enter the number of nights (1 or more).";
+				return;
+			}
+			var total = rate * nights;
+			var note = "";
+			if (nights >= 7) {
+				total = total * 0.9;
+				note = " (10% discount for 7+ nights!)";
+			}
+			result.textContent = nights + " night(s) in the " + roomName + ": $" + total.toFixed(2) + note;
+		}
+	</script>
+</body>
+</html>

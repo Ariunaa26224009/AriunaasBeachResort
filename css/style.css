@@ -1,0 +1,382 @@
+/* ===== Ariunaa's Beach Resort - Tropical Sunset theme ===== */
+:root {
+	--coral: #ff6b4a;
+	--coral-dark: #d9452a;
+	--orange: #ffb347;
+	--navy: #1b2a49;
+	--cream: #fff3e0;
+}
+body {
+	background: var(--cream);
+	color: var(--navy);
+	font-family: Georgia, "Times New Roman", Times, serif;
+	margin: 0;
+}
+#background {
+	background: linear-gradient(#ffb347 0%, #ff6b4a 25%, #fff3e0 60%);
+	min-height: 100vh;
+}
+#page {
+	width: 960px;
+	margin: 0 auto;
+}
+img {
+	border: 0;
+}
+/*------------------------------ HEADER ------------------------------*/
+#header {
+	margin-bottom: 20px;
+	padding-top: 20px;
+}
+#logo {
+	float: left;
+	margin-bottom: 20px;
+	margin-left: 49px;
+}
+#logo img {
+	display: block;
+}
+/** Navigation **/
+#navigation {
+	background: var(--navy);
+	border-radius: 12px;
+	clear: both;
+	height: 50px;
+	width: 860px;
+	margin: 0 auto;
+	padding: 1px;
+}
+#navigation ul {
+	display: inline-block;
+	width: 860px;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+#navigation li {
+	float: left;
+	height: 49px;
+	width: 215px;
+	margin: 0;
+	text-align: center;
+}
+#navigation li a {
+	color: #ffe0b2;
+	display: block;
+	font: bold 14px/48px Arial, Helvetica, sans-serif;
+	height: 49px;
+	text-decoration: none;
+	text-transform: uppercase;
+	border-radius: 12px;
+}
+#navigation li a:hover {
+	background: var(--orange);
+	color: var(--navy);
+}
+#navigation li.selected a {
+	background: var(--coral);
+	color: #fff;
+}
+/*------------------------------ CONTENTS ------------------------------*/
+#contents {
+	display: inline-block;
+	width: 865px;
+	padding: 0 47px;
+}
+#contents h1 {
+	color: var(--coral-dark);
+	font: 26px/30px Georgia, "Times New Roman", Times, serif;
+	margin: 18px 0 20px;
+	padding-left: 2px;
+	text-transform: uppercase;
+}
+#contents div.body h1 {
+	font-size: 30px;
+	margin: 0 0 18px;
+}
+#contents h2 {
+	color: var(--coral-dark);
+	font: 22px/30px Georgia, "Times New Roman", Times, serif;
+	margin: 0 0 14px;
+	text-transform: uppercase;
+}
+#contents h2 a {
+	color: var(--coral-dark);
+	text-decoration: none;
+}
+#contents p {
+	color: var(--navy);
+	font-size: 15px;
+	line-height: 30px;
+	margin: 0;
+	padding: 0 0 24px 2px;
+}
+#contents p a {
+	color: var(--coral-dark);
+}
+#contents p a:hover {
+	color: var(--coral);
+}
+/** white content boxes **/
+#contents div.box {
+	background: #fff;
+	border: 2px solid var(--orange);
+	border-radius: 14px;
+	margin: 0 1px 20px;
+}
+#contents div.body {
+	min-height: 500px;
+	padding: 30px 40px 10px;
+}
+/** Adbox (banner on the home page) **/
+#adbox {
+	background: var(--navy);
+	border-radius: 14px;
+	width: 852px;
+	margin: 0 auto 20px;
+	padding: 4px 5px 18px;
+}
+#adbox img {
+	display: block;
+	width: 852px;
+	height: 300px;
+	object-fit: cover;
+	object-position: center bottom;
+	border-radius: 10px;
+}
+#adbox h1 {
+	color: var(--orange);
+	padding: 0 16px;
+}
+#adbox h2#welcome {
+	color: #fff;
+	font-size: 26px;
+	text-align: center;
+	text-transform: none;
+	margin: 0 0 16px;
+}
+#adbox p {
+	color: var(--cream);
+	font-size: 16px;
+	padding: 0 16px 8px;
+}
+#adbox p a {
+	color: var(--orange);
+	text-decoration: underline;
+}
+#adbox p a:hover {
+	color: #fff;
+}
+/** JS tool **/
+#adbox #myTool {
+	background: var(--cream);
+	color: var(--navy);
+	border: 3px dashed var(--coral);
+	border-radius: 16px;
+	padding: 16px;
+	margin: 16px;
+	text-align: center;
+}
+#adbox #myTool h3 {
+	color: var(--coral-dark);
+	margin: 0 0 10px;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+}
+#adbox #myTool select, #adbox #myTool input {
+	padding: 8px;
+	border: 2px solid var(--orange);
+	border-radius: 6px;
+	font-size: 15px;
+	margin: 4px;
+}
+#adbox #myTool button {
+	background: var(--coral);
+	color: #fff;
+	border: 0;
+	border-radius: 8px;
+	cursor: pointer;
+	font-size: 15px;
+	padding: 10px 18px;
+}
+#adbox #myTool button:hover {
+	background: var(--orange);
+	color: var(--navy);
+}
+#adbox #myTool p {
+	color: var(--navy);
+	font-weight: bold;
+	padding: 10px 0 0;
+	margin: 0;
+}
+/** MAIN **/
+#main {
+	float: left;
+	min-height: 100px;
+	width: 566px;
+}
+#main div.box {
+	margin-bottom: 12px;
+}
+#main div.box > div > div {
+	padding: 17px;
+}
+#main div.box h3 {
+	color: var(--coral-dark);
+	font-weight: normal;
+	letter-spacing: 1px;
+	border-bottom: 1px dotted var(--orange);
+	margin: 0;
+	padding: 0 0 12px;
+	text-transform: uppercase;
+}
+/** SIDEBAR **/
+#sidebar {
+	float: right;
+	height: auto;
+	width: 285px;
+}
+#sidebar div.section {
+	position: relative;
+	height: 144px;
+	margin-bottom: 12px;
+}
+#sidebar div.section > a {
+	display: block;
+	height: 144px;
+}
+#sidebar div.section img {
+	display: block;
+	box-sizing: border-box;
+	width: 285px;
+	height: 144px;
+	object-fit: cover;
+	border: 3px solid var(--orange);
+	border-radius: 12px;
+}
+#sidebar div.section span.label {
+	position: absolute;
+	left: 3px;
+	right: 3px;
+	bottom: 3px;
+	background: rgba(27, 42, 73, 0.8);
+	color: var(--orange);
+	border-radius: 0 0 9px 9px;
+	font: bold 16px/34px Arial, Helvetica, sans-serif;
+	text-align: center;
+	text-transform: uppercase;
+}
+#sidebar div.section > a:hover {
+	opacity: 0.8;
+}
+/** testimonials **/
+#testimonials p {
+	display: inline-block;
+	font-style: italic;
+	line-height: 24px;
+	padding-bottom: 3px;
+}
+#testimonials p span {
+	float: right;
+	font-style: normal;
+}
+#testimonials p span a {
+	color: var(--coral-dark);
+	text-decoration: none;
+}
+/** Rooms and Activities **/
+#rooms, #sites {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+#rooms li, #sites li {
+	display: inline-block;
+	width: 784px;
+	border-top: 1px solid var(--orange);
+	padding: 30px 0;
+	position: relative;
+}
+#rooms li:first-child, #sites li:first-child {
+	border-top: 0;
+}
+#rooms li img, #sites li img {
+	width: 260px;
+	height: 180px;
+	object-fit: cover;
+	border: 3px solid var(--orange);
+	border-radius: 10px;
+}
+#rooms li img {
+	float: left;
+	margin-right: 15px;
+}
+#rooms li {
+	min-height: 180px;
+}
+#rooms .rate {
+	color: var(--coral-dark);
+	display: inline-block;
+	font: bold 16px/35px Georgia, "Times New Roman", Times, serif;
+	height: 35px;
+	width: 138px;
+	border: 2px solid var(--coral);
+	border-radius: 8px;
+	text-align: center;
+	position: absolute;
+	bottom: 30px;
+}
+#sites li {
+	padding-bottom: 0;
+}
+#sites li img {
+	float: right;
+	margin-left: 15px;
+}
+/*------------------------------ FOOTER ------------------------------*/
+#footer {
+	color: var(--navy);
+	font-size: 14px;
+	line-height: 48px;
+	margin: 0 0 20px;
+	padding-top: 20px;
+	text-transform: uppercase;
+}
+#footer > div {
+	background: var(--navy);
+	border-radius: 12px;
+	height: 48px;
+	width: 822px;
+	margin: 0 auto;
+	padding: 0 20px;
+	text-align: right;
+}
+#footer ul.navigation {
+	float: left;
+	display: inline-block;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+#footer ul.navigation li {
+	float: left;
+	margin-right: 10px;
+}
+#footer ul.navigation li a {
+	color: var(--orange);
+	padding: 0 5px;
+	text-decoration: none;
+}
+#footer ul.navigation li a:hover {
+	color: #fff;
+}
+#footer ul.navigation li.active a {
+	color: #fff;
+}
+#footer p {
+	color: var(--navy);
+	font-weight: bold;
+	margin: 0;
+	text-align: center;
+	text-transform: none;
+}
