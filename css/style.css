@@ -380,3 +380,20 @@ img {
 	text-align: center;
 	text-transform: none;
 }
+
+#templateLink {
+	clear: both;
+	text-align: center;
+	font-size: 17px;
+	color: #1b2a49;
+	margin: 0 0 14px;
+	padding: 0;
+}
+#templateLink a {
+	color: #1b2a49;
+	font-weight: bold;
+	text-decoration: underline;
+}
+#templateLink a:hover {
+	color: #fff;
+}
